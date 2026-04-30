@@ -1,0 +1,84 @@
+<script>
+  const { title = '', year = '', image = '', href = '#' } = $props();
+</script>
+
+<a class="card" href={href}>
+  <div class="media" style="background-image: url('{image}');"></div>
+  <div class="meta">
+    <div class="text-group">
+      <span class="title">{title}</span>
+      <span class="year">/ {year}</span>
+    </div>
+    <span class="arrow" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 17L17 7" />
+        <path d="M7 7H17V17" />
+      </svg>
+    </span>
+  </div>
+</a>
+
+<style>
+  .card {
+    display: block;
+    width: 100%;
+    color: var(--color-content-primary);
+    text-decoration: none;
+    font-family: var(--font-family-1);
+  }
+
+  .media {
+    width: 100%;
+    aspect-ratio: 664 / 400;
+    border-radius: var(--radius-xs, 4px);
+    background-color: #111;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    transition: transform 180ms ease;
+  }
+
+  .meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-2, 8px);
+    margin-top: var(--spacing-2, 8px);
+    font-size: var(--spacing-5, 24px);
+  }
+
+  .text-group {
+    display: flex;
+    gap: var(--spacing-2, 8px);
+    align-items: center;
+    white-space: nowrap;
+  }
+
+  .title {
+    color: var(--color-content-primary);
+  }
+
+  .year {
+    color: var(--color-content-secondary);
+  }
+
+  .arrow {
+    display: inline-flex;
+    width: 24px;
+    height: 24px;
+    color: var(--color-content-primary);
+    flex-shrink: 0;
+  }
+
+  .arrow svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  @media (pointer: fine) {
+    .card:hover .media {
+      transform: translateY(-2px);
+    }
+  }
+</style>
