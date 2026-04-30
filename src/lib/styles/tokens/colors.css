@@ -14,11 +14,12 @@
 
 [data-theme='light'] {
   --color-content-primary: #19191c;
-  --color-content-secondary: #5f2bc7;
-  --color-link-default: #491fab;
-  --color-link-hover: #040404;
-  --color-filter-content-selected: #491fab;
-  --color-filter-background-selected: #fafafa;
+  --color-content-secondary: #7d7e8b;
+  --color-link-hover: #5f2bc7;
+  --color-link-default: #040404;
+  --color-filter-content-selected: #fafafa;
+  --color-filter-background-hover: #f5f5f5;
+  --color-filter-background-selected: #491fab;
   --color-background-primary: #fafafa;
   --color-background-secondary: #f5f5f5;
   --icon-color: #491fab;
@@ -30,6 +31,7 @@
   --color-link-default: #fafafa;
   --color-link-hover: #5f2bc7;
   --color-filter-content-selected: #fafafa;
+  --color-filter-background-hover: #19191c;
   --color-filter-background-selected: #491fab;
   --color-background-primary: #040404;
   --color-background-secondary: #19191c;

@@ -1,12 +1,20 @@
 <script>
   const { className = '' } = $props();
+
+  function toggleTheme() {
+    const html = document.documentElement;
+    const currentTheme = html.getAttribute('data-theme');
+    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+    html.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+  }
 </script>
 
 <nav class={className}>
-  <div class="brand">A—P</div>
+  <button class="brand" onclick={toggleTheme} type="button">A—P</button>
   <div class="links">
     <a href="#about">About</a>
-    <a href="https://twitter.com/aleporri_" target="_blank" rel="noreferrer">@aleporri_</a>
+    <a href="https://instagram.com/aleporri_" target="_blank" rel="noreferrer">@aleporri_</a>
   </div>
 </nav>
 
@@ -29,6 +37,20 @@
     letter-spacing: 0;
   }
 
+  .brand {
+    border: none;
+    background: transparent;
+    color: var(--color-content-primary);
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+
+  .brand:hover {
+    color: var(--color-link-hover);
+    transform: scale(1.05);
+  }
+
   .links {
     display: flex;
     gap: var(--spacing-6, 32px);
@@ -39,6 +61,7 @@
     color: var(--color-link-default);
     text-decoration: none;
     white-space: nowrap;
+    transition: color 0.3s ease, background-color 0.3s ease;
   }
 
   .links a:hover {

@@ -5,6 +5,14 @@
 	import "$lib/styles/tokens.css";
 
 	let { children } = $props();
+
+	// Initialize theme from localStorage or system preference
+	if (typeof window !== 'undefined') {
+		const savedTheme = localStorage.getItem('theme');
+		const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+		const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+		document.documentElement.setAttribute('data-theme', theme);
+	}
 </script>
 
 <svelte:head>

@@ -1,10 +1,16 @@
 <script>
-  const { className = '', active = 'Music' } = $props();
+  const { className = '' } = $props();
+  let selected = $state('Music');
+
+  /** @param {string} value */
+  function toggleTab(value) {
+    selected = selected === value ? '' : value;
+  }
 </script>
 
 <div class={className}>
-  <button class="pill {active === 'Music' ? 'active' : ''}" type="button">Music</button>
-  <button class="pill {active === 'Gaming' ? 'active' : ''}" type="button">Gaming</button>
+  <button class="pill {selected === 'Music' ? 'active' : ''}" onclick={() => toggleTab('Music')} type="button">Music</button>
+  <button class="pill {selected === 'Gaming' ? 'active' : ''}" onclick={() => toggleTab('Gaming')} type="button">Gaming</button>
 </div>
 
 <style>
@@ -24,7 +30,7 @@
     font-weight: 500;
     font-size: var(--spacing-5, 24px);
     cursor: pointer;
-    transition: background-color 180ms ease, color 180ms ease;
+    transition: color 0.3s ease, background-color 0.3s ease;
   }
 
   .pill.active {
@@ -33,6 +39,7 @@
   }
 
   .pill:hover {
-    color: var(--color-link-hover);
+    color: var(--color-content-primary);
+    background: var(--color-filter-background-hover);
   }
 </style>

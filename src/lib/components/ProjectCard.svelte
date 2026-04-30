@@ -36,7 +36,7 @@
     background-size: cover;
     background-repeat: no-repeat;
     overflow: hidden;
-    transition: transform 180ms ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
 
   .meta {
@@ -69,6 +69,9 @@
     height: 24px;
     color: var(--color-content-primary);
     flex-shrink: 0;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
   }
 
   .arrow svg {
@@ -78,7 +81,12 @@
 
   @media (pointer: fine) {
     .card:hover .media {
-      transform: translateY(-2px);
+      box-shadow: 0 0 0 var(--spacing-1) var(--color-link-hover);
+    }
+
+    .card:hover .arrow {
+      opacity: 1;
+      transform: translateY(0);
     }
   }
 </style>
