@@ -67,4 +67,39 @@
   .links a:hover {
     color: var(--color-link-hover);
   }
+
+  /* Tablet: 768px and below */
+  @media (max-width: 768px) {
+    nav {
+      gap: var(--spacing-4, 16px);
+    }
+
+    .brand,
+    .links a {
+      font-size: 18px;
+    }
+
+    .links {
+      gap: var(--spacing-4, 16px);
+    }
+  }
+
+  /* Mobile: 425px and below */
+  @media (max-width: 425px) {
+    nav {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--spacing-4, 16px);
+    }
+
+    .brand,
+    .links a {
+      font-size: 14px;
+    }
+
+    .links {
+      gap: var(--spacing-2, 8px);
+      flex-wrap: wrap;
+    }
+  }
 </style>

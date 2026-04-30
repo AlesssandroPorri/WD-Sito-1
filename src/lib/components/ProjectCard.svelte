@@ -89,4 +89,25 @@
       transform: translateY(0);
     }
   }
+
+  /* Tablet: 768px and below */
+  @media (max-width: 768px) {
+    .meta {
+      font-size: 18px;
+      margin-top: var(--spacing-2, 8px);
+    }
+  }
+
+  /* Mobile: 425px and below */
+  @media (max-width: 425px) {
+    .meta {
+      font-size: 14px;
+      margin-top: var(--spacing-1, 4px);
+    }
+
+    .arrow {
+      width: 18px;
+      height: 18px;
+    }
+  }
 </style>

@@ -42,4 +42,28 @@
     color: var(--color-content-primary);
     background: var(--color-filter-background-hover);
   }
+
+  /* Tablet: 768px and below */
+  @media (max-width: 768px) {
+    div {
+      gap: var(--spacing-4, 16px);
+    }
+
+    .pill {
+      padding: var(--spacing-2, 8px) var(--spacing-4, 16px);
+      font-size: 18px;
+    }
+  }
+
+  /* Mobile: 425px and below */
+  @media (max-width: 425px) {
+    div {
+      gap: var(--spacing-2, 8px);
+    }
+
+    .pill {
+      padding: var(--spacing-1, 4px) var(--spacing-2, 8px);
+      font-size: 14px;
+    }
+  }
 </style>

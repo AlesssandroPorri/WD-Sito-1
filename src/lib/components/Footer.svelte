@@ -26,12 +26,32 @@
     gap: var(--spacing-3, 12px);
     color: var(--color-content-primary);
     font-family: var(--font-family-1);
-    font-size: 0.85rem;
-    letter-spacing: 0.16em;
+    font-size: var(--spacing-3, 12px);
+    letter-spacing: var(--spacing-1, 4px);
     text-transform: uppercase;
   }
 
   .dot {
     color: var(--color-content-secondary);
+  }
+
+  /* Tablet: 768px and below */
+  @media (max-width: 768px) {
+    .content {
+      gap: var(--spacing-2, 8px);
+      font-size: 12px;
+    }
+  }
+
+  /* Mobile: 425px and below */
+  @media (max-width: 425px) {
+    footer {
+      padding: var(--spacing-4, 16px) 0;
+    }
+
+    .content {
+      gap: var(--spacing-1, 4px);
+      font-size: 10px;
+    }
   }
 </style>
