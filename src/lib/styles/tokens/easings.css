@@ -1,0 +1,5 @@
+/* Radius tokens */
+:root {
+  --radius-xs: 4px;
+  --radius-full: 999px;
+}
