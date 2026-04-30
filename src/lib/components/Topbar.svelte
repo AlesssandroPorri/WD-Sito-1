@@ -13,7 +13,7 @@
 <nav class={className}>
   <button class="brand" onclick={toggleTheme} type="button">A—P</button>
   <div class="links">
-    <a href="#about">About</a>
+    <a href="#">About</a>
     <a href="https://instagram.com/aleporri_" target="_blank" rel="noreferrer">@aleporri_</a>
   </div>
 </nav>
